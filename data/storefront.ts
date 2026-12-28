@@ -1,0 +1,100 @@
+export const BLUEPRINTS = [
+  {
+    id: 'service-quote',
+    tag: 'SERVICE & QUOTE ENGINE',
+    title: 'Voice-to-Quote & Local Lead Desk',
+    proofName: 'GLAD AI Studio',
+    proofUrl: 'https://gladai.com.au',
+    turnaround: '48 Hours',
+    idealFor: 'Tradies, builders, cleaners, mobile mechanics & local services',
+    features: [
+      '30-second job quote & instant customer intake flow',
+      'Google Single Sign-In & Supabase lead dashboard',
+      'Mobile-first field UI built for on-site use',
+    ],
+  },
+  {
+    id: 'broadcast-media',
+    tag: '24/7 BROADCAST & NEWS DESK',
+    title: 'Studio Newsroom & Content Publisher',
+    proofName: 'MackSports',
+    proofUrl: 'https://macksports.com.au',
+    turnaround: '48 Hours',
+    idealFor: 'Media brands, podcasts, niche publishers & community clubs',
+    features: [
+      'Two-column broadcast desk with live breaking wire ticker',
+      'Swipe Story mobile reader & instant article publishing',
+      'Built-in sponsor banner & AdSense monetization slots',
+    ],
+  },
+  {
+    id: 'intel-hub',
+    tag: 'LIVE INTEL & DATA HUB',
+    title: 'Rapid-Fire Market & Analytics Engine',
+    proofName: 'madzCrew',
+    proofUrl: 'https://madzcrew.com.au',
+    turnaround: '48 Hours',
+    idealFor: 'Analysts, tipsters, fantasy leagues & paid newsletters',
+    features: [
+      'High-speed slate cards & live market/data strips',
+      'Automated compliance footers & affiliate CTA routing',
+      'Built for $20/mo VIP subscriber conversion funnels',
+    ],
+  },
+  {
+    id: 'event-hub',
+    tag: 'EVENT, FIGHT & TICKET HUB',
+    title: 'Card, Roster & Ticket Funnel Platform',
+    proofName: 'MMAThudz',
+    proofUrl: 'https://mmathudz.com.au',
+    turnaround: '48–72 Hours',
+    idealFor: 'Gyms, promoters, local leagues & event organizers',
+    features: [
+      'Event card architecture, athlete/roster profiles & results',
+      'Admin content manager & Stripe checkout integration',
+      'Fast mobile-first load times on stadium/venue 4G',
+    ],
+  },
+];
+
+export const PACKAGES = [
+  {
+    name: 'Launchpad Site',
+    price: '$1,490',
+    turnaround: '5-Day Delivery',
+    badge: 'MOST POPULAR',
+    summary: 'High-converting Broadcast Studio landing site with lead capture & local SEO.',
+    bullets: [
+      'Custom branded Next.js + Tailwind build',
+      'Mobile-first Broadcast Studio UI',
+      'Supabase lead capture + email alerts',
+      'Cloudflare DNS, SSL & Vercel deployment',
+    ],
+  },
+  {
+    name: 'Pro Content / Commerce Hub',
+    price: '$3,490',
+    turnaround: '10-Day Delivery',
+    badge: 'BEST VALUE',
+    summary: 'Full database-backed platform with CMS, user accounts, or Stripe payments.',
+    bullets: [
+      'Everything in Launchpad Site',
+      'Supabase database + admin dashboard',
+      'Stripe checkout or subscription paywall',
+      'White-label Blueprint customization',
+    ],
+  },
+  {
+    name: 'Custom AI / SaaS MVP',
+    price: '$5,990+',
+    turnaround: '2–3 Week Delivery',
+    badge: 'FULL PLATFORM',
+    summary: 'Two-sided marketplaces, AI workflows, and custom web applications.',
+    bullets: [
+      'Custom multi-role user auth & workflows',
+      'AI integration (voice, quoting, or content)',
+      'Full GitHub repo & cloud ownership on handover',
+      'Optional weekly upgrade retainer ($299/mo)',
+    ],
+  },
+];
