@@ -1,7 +1,7 @@
 'use client';
 
 import { useState } from 'react';
-import { CheckCircle2, ShieldCheck, ArrowRight } from 'lucide-react';
+import { CheckCircle2, ShieldCheck, ArrowRight, Mail } from 'lucide-react';
 import { supabase } from '@/lib/supabase';
 import { BLUEPRINTS, PACKAGES } from '@/data/storefront';
 
@@ -34,6 +34,13 @@ export default function LeadIntakeForm() {
       }
     }
 
+    // Trigger instant studio notification & client auto-reply (non-blocking until Resend key is added)
+    fetch('/api/lead', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(form),
+    }).catch(() => {});
+
     setLoading(false);
     setSubmitted(true);
   };
@@ -44,7 +51,7 @@ export default function LeadIntakeForm() {
         <CheckCircle2 className="w-12 h-12 text-emerald-600 mx-auto mb-3" />
         <h3 className="text-2xl font-extrabold text-slate-900">Founding 5 Spot Requested</h3>
         <p className="text-slate-600 mt-2 max-w-md mx-auto">
-          We have received your brief for <strong>{form.business_name}</strong>. We will review your scope and send your private staging timeline within 24 hours.
+          We have received your brief for <strong>{form.business_name}</strong>. Watch your inbox (<strong>{form.email}</strong>)—we run 100% via email and will send your private staging link within 24–48 hours.
         </p>
       </div>
     );
@@ -78,6 +85,13 @@ export default function LeadIntakeForm() {
       </div>
 
       <textarea required rows={3} placeholder="Tell us in 2–3 sentences what your site needs to do..." value={form.project_brief} onChange={(e) => setForm({ ...form, project_brief: e.target.value })} className="w-full rounded-lg border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 focus:border-slate-900 focus:outline-none" />
+
+      <div className="flex items-start gap-2.5 rounded-lg border border-slate-200 bg-slate-50 px-3.5 py-2.5 text-xs text-slate-700">
+        <Mail className="w-4 h-4 text-slate-900 shrink-0 mt-0.5" />
+        <span>
+          <strong className="text-slate-900">ZERO SALES CALLS:</strong> 100% email &amp; live staging link workflow. Inspect your working site via email before paying a cent.
+        </span>
+      </div>
 
       {errorMsg && <p className="text-xs font-semibold text-red-600">{errorMsg}</p>}
 
